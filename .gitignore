@@ -1,0 +1,8 @@
+# В репозиторий попадают только исходники; всё остальное (сборка, сайт, картинки) - нет
+*
+!.gitignore
+!README.md
+!club_mstar_presence.py
+!build.bat
+!config.ini
+!icon.ico
