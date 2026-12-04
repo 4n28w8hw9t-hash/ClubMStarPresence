@@ -75,7 +75,7 @@ MODE_TEXT = {
 
 
 ROOM_MAX = 6                                   # больше 6 человек в комнату не входит
-MODE_ICON_URL = "https://mstar-presence.pages.dev/icons/mode_round_{}.png"   # круглые значки режимов в цветах плашек из игры
+MODE_ICON_URL = "https://mstar-presence.website.yandexcloud.net/icons/mode_round_{}.png"   # круглые значки режимов в цветах плашек из игры
 
 
 def mode_icon(mode):
@@ -186,7 +186,7 @@ SCREEN_ICONS = {
 
 # Картинки сцен, лаунжей и домов из самой игры (NurienGame/Content/Packages/GUI/*.upk), лежат на сайте: icons/<карта>.jpg.
 # Discord показывает картинку по ссылке, загружать её в Developer Portal не нужно.
-GAME_ICON_URL = "https://mstar-presence.pages.dev/icons/{}.jpg"
+GAME_ICON_URL = "https://mstar-presence.website.yandexcloud.net/icons/{}.jpg"
 GAME_ICONS = frozenset("""
     bg_lounge_cjywedding bg_lounge_kddwpark bg_lounge_kdkagencya bg_lounge_kdkagencyaa bg_lounge_kdkclan
     bg_lounge_knycircle bg_lounge_knycirclea bg_lounge_knycircleh bg_lounge_knyfishinga bg_lounge_ldsloungea
@@ -240,13 +240,15 @@ ICONS_ON = True        # или icons = off в config.ini, если картин
 ICON_B64 = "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"
 
 APP_NAME = "ClubMStarPresence"
-APP_VERSION = "1.8.4"          # при выпуске обновления увеличьте число и пересоберите .exe
+APP_VERSION = "1.8.5"          # при выпуске обновления увеличьте число и пересоберите .exe
 # Обновления берутся только с нашего сайта. Пусто = проверка выключена.
-UPDATE_FEED = "https://mstar-presence.pages.dev/version.json"   # версия и ссылка на новый .exe
-UPDATE_FILES = "https://mstar-presence.pages.dev/"
+# Сайт лежит в двух местах: Yandex (открывается и в России, и в Европе) и Cloudflare (запасной).
+UPDATE_SITES = ("https://mstar-presence.website.yandexcloud.net/", "https://mstar-presence.pages.dev/")
+UPDATE_FEED = UPDATE_SITES[0] + "version.json"   # версия и ссылка на новый .exe
+UPDATE_FILES = UPDATE_SITES[0]
 UPDATE_CHECK_MINUTES = 10      # как часто проверять новые версии
 GAME_SITE = "https://launch.dance.vg/"                                       # сайт игры (кнопка «Скачать игру»)
-APP_SITE = "https://mstar-presence.pages.dev/"                                 # наш сайт (кнопка «Club MStar Presence»)
+APP_SITE = "https://mstar-presence.website.yandexcloud.net/"                                 # наш сайт (кнопка «Club MStar Presence»)
 SITE_BUTTON = {"label": "Club MStar Presence", "url": APP_SITE}
 DEFAULT_BUTTONS = [{"label": "Скачать игру", "url": GAME_SITE}, SITE_BUTTON]   # Discord показывает до двух кнопок
 EXE_NAME = APP_NAME + ".exe"
@@ -1774,15 +1776,35 @@ def _ver(text):
     return tuple(int(x) for x in re.findall(r"\d+", text or "")[:4]) or (0,)
 
 
+def _our_url(url):
+    """Ссылка ведёт на один из наших сайтов."""
+    return any(url.startswith(site) for site in UPDATE_SITES)
+
+
+def _mirrors(url):
+    """Тот же файл на всех наших сайтах, в порядке UPDATE_SITES (Yandex первым)."""
+    for site in UPDATE_SITES:
+        if url.startswith(site):
+            return [s + url[len(site):] for s in UPDATE_SITES]
+    return [url]
+
+
 def _fetch_latest_feed():
-    """Версия и ссылка из файла version.json на нашем сайте."""
-    req = urllib.request.Request(UPDATE_FEED, headers={"User-Agent": APP_NAME, "Cache-Control": "no-cache"})
-    with urllib.request.urlopen(req, timeout=12) as r:
-        data = json.load(r)
-    tag, url = str(data.get("version", "")), str(data.get("url", ""))
-    if not tag or not url.startswith(UPDATE_FILES):
-        raise ValueError("в version.json нет версии или ссылки")
-    return tag, url, str(data.get("notes") or "").strip()
+    """Версия и ссылка из файла version.json: пробуем сайты по очереди."""
+    err = None
+    for site in UPDATE_SITES:
+        try:
+            req = urllib.request.Request(site + "version.json",
+                                         headers={"User-Agent": APP_NAME, "Cache-Control": "no-cache"})
+            with urllib.request.urlopen(req, timeout=12) as r:
+                data = json.load(r)
+            tag, url = str(data.get("version", "")), str(data.get("url", ""))
+            if not tag or not _our_url(url):
+                raise ValueError("в version.json нет версии или ссылки")
+            return tag, url, str(data.get("notes") or "").strip()
+        except Exception as e:
+            err = e
+    raise err
 
 
 def fetch_latest():
@@ -1795,20 +1817,29 @@ def fetch_latest():
 
 def download_update(url):
     """Скачивает новый .exe рядом с установленным. Берём только файл с нашего сайта."""
-    if not url.startswith(UPDATE_FILES):
+    if not _our_url(url):
         raise ValueError("ссылка не из наших источников")
     os.makedirs(INSTALL_DIR, exist_ok=True)
     part, final = os.path.join(INSTALL_DIR, "update.part"), os.path.join(INSTALL_DIR, "update.exe")
-    req = urllib.request.Request(url, headers={"User-Agent": APP_NAME})
-    with urllib.request.urlopen(req, timeout=60) as r, open(part, "wb") as f:
-        shutil.copyfileobj(r, f)
-    with open(part, "rb") as f:
-        head = f.read(2)
-    if head != b"MZ" or os.path.getsize(part) < 1_000_000:
-        os.remove(part)
-        raise ValueError("скачанный файл не похож на программу")
-    os.replace(part, final)
-    return final
+    err = None
+    for src in _mirrors(url):                      # если один сайт недоступен, берём с другого
+        try:
+            req = urllib.request.Request(src, headers={"User-Agent": APP_NAME})
+            with urllib.request.urlopen(req, timeout=60) as r, open(part, "wb") as f:
+                shutil.copyfileobj(r, f)
+            with open(part, "rb") as f:
+                head = f.read(2)
+            if head != b"MZ" or os.path.getsize(part) < 1_000_000:
+                raise ValueError("скачанный файл не похож на программу")
+            os.replace(part, final)
+            return final
+        except Exception as e:
+            err = e
+            try:
+                os.remove(part)
+            except OSError:
+                pass
+    raise err
 
 
 def _update_state_path():

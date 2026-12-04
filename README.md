@@ -8,7 +8,7 @@
 При наведении на картинку видно сцену или место и сложность песни.
 Название песни показывается только если в меню значка в трее включено «Не показывать ник и уровень».
 
-Сайт и загрузка: https://mstar-presence.pages.dev/
+Сайт и загрузка: https://mstar-presence.website.yandexcloud.net/ (запасной адрес: https://mstar-presence.pages.dev/)
 
 ## Что делает программа
 
@@ -17,7 +17,7 @@
   `PROCESS_QUERY_INFORMATION | PROCESS_VM_READ` — запись в память игры невозможна.
   Ищите в коде `OpenProcess` и класс `GameMemory`.
 - **Передаёт статус в Discord** через локальное подключение (библиотека `pypresence`).
-- **Проверяет обновления** на https://mstar-presence.pages.dev/version.json и берёт оттуда иконки.
+- **Проверяет обновления** на https://mstar-presence.website.yandexcloud.net/version.json (если не открывается — на https://mstar-presence.pages.dev/version.json) и берёт оттуда иконки.
   Больше программа ни с какими сайтами не связывается и никаких данных о вас никуда не отправляет.
 
 ## Как собрать самому
